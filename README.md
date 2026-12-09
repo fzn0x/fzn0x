@@ -1,5 +1,6 @@
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=1000&height=50&lines=Hi+I'm+fzn0x%2C+fullstack+developer+;and+agentic+%26+blockchain+systems+architect;founder+of+Midori+Research" width="100%" alt="Hi, I'm fzn0x" />
+  <a href="https://trendshift.io/developers/5798?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-5798" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/developers/5798" alt="fzn0x | Trendshift" width="250" height="55"/></a>
 <br><br>
 
 <a href="https://www.midoriresearch.com/"><img src="https://img.shields.io/badge/midoriresearch.com-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
