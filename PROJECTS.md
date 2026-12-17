@@ -26,7 +26,7 @@ All public and open source. Descriptions are straight from each repo.
 
 | Project | Description | Built with |
 | :--- | :--- | :--- |
-| **[watchtower](https://github.com/fzn0x/watchtower)**<br>![stars](https://img.shields.io/badge/stars-227-f5c518?style=flat-square&logo=github) | Watchtower - Beginner-friendly AI-powered penetration testing automation CLI with orchestrated agentic workflows. | `Python` `LangGraph` `LangChain` `LiteLLM` `ChromaDB` `Pydantic` `SQLAlchemy` `Docker` · Claude, OpenAI, Gemini, Ollama, OpenRouter · 23 tools incl. `nmap` `nuclei` `sqlmap` `ffuf` |
+| **[watchtower](https://github.com/fzn0x/watchtower)**<br>![stars](https://img.shields.io/badge/stars-228-f5c518?style=flat-square&logo=github) | Watchtower - Beginner-friendly AI-powered penetration testing automation CLI with orchestrated agentic workflows. | `Python` `LangGraph` `LangChain` `LiteLLM` `ChromaDB` `Pydantic` `SQLAlchemy` `Docker` · Claude, OpenAI, Gemini, Ollama, OpenRouter · 23 tools incl. `nmap` `nuclei` `sqlmap` `ffuf` |
 | **[yolali](https://github.com/fzn0x/yolali)**<br>[Docs](https://fzn0x.github.io/yolali) | A YOLO you can actually read: clean-room, NMS-free, fully typed PyTorch object detection (Apache-2.0) | `Python` `PyTorch` `torchvision` `OpenCV` `ONNX Runtime` `DINOv2 (timm)` `uv` `Ruff` `Pyright` `MkDocs Material` |
 | **[transformer](https://github.com/fzn0x/transformer)**<br>![stars](https://img.shields.io/badge/stars-3-f5c518?style=flat-square&logo=github) | Transformer architecture in Node.js, foundation to modern AI models. | `JavaScript` `Node.js` · built from scratch on typed arrays, no ML frameworks |
 
@@ -59,7 +59,7 @@ All public and open source. Descriptions are straight from each repo.
 | Project | Description | Built with |
 | :--- | :--- | :--- |
 | **[jawascript](https://github.com/fzn0x/jawascript)**<br>![stars](https://img.shields.io/badge/stars-1-f5c518?style=flat-square&logo=github)<br>[Website](https://fzn0x.github.io/jawascript/) | JawaScript: a compiled programming language with Javanese keywords. Rust frontend, a custom MLIR dialect lowered to LLVM, and a Boehm GC runtime. | `Rust` `C++17` `C` `MLIR` `LLVM` `TableGen` `CMake` `Boehm GC` |
-| **[redix](https://github.com/fzn0x/redix)**<br>![stars](https://img.shields.io/badge/stars-4-f5c518?style=flat-square&logo=github) | Redix is a simplified, mini and lightweight version of Redis built in Rust. For minimal apps only. | `Rust` `Tokio` `DashMap` `bincode` `clap` `rustyline` |
+| **[redix](https://github.com/fzn0x/redix)**<br>![stars](https://img.shields.io/badge/stars-6-f5c518?style=flat-square&logo=github) | Redix is a simplified, mini and lightweight version of Redis built in Rust. For minimal apps only. | `Rust` `Tokio` `DashMap` `bincode` `clap` `rustyline` |
 | **[midway-racer](https://github.com/fzn0x/midway-racer)**<br>![stars](https://img.shields.io/badge/stars-1-f5c518?style=flat-square&logo=github)<br>[Play in browser](https://fzn0x.github.io/midway-racer/) | Cycle-accurate Intel 8080 emulator for Midway's Laguna Racer and 280-ZZZAP arcade racers, written in Rust | `Rust` `WebAssembly` `wasm-bindgen` `cpal` `gilrs` `minifb` · `TypeScript` `Vite` |
 | **[nat-simulation](https://github.com/fzn0x/nat-simulation)** | Learn how NAT masquerading (iptables MASQUERADE) works with three small Go programs: a client, a router and a server. No root, no real firewall. | `Go` · standard library only |
 
