@@ -11,7 +11,7 @@
 <img src="https://github.com/honojs.png?size=40" width="20" /> **[Hono](https://github.com/honojs/hono/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged)**<br>
 <sub>Web framework built on Web Standards</sub>
 
-<img src="https://img.shields.io/badge/stars-33.4k-E36002?style=flat-square&logo=github" />
+<img src="https://img.shields.io/badge/stars-33.5k-E36002?style=flat-square&logo=github" />
 <img src="https://img.shields.io/badge/merged_PRs-11-E36002?style=flat-square" />
 <img src="https://img.shields.io/badge/2024-555?style=flat-square" />
 
@@ -98,7 +98,7 @@
 | [open-sauced/open-sauced](https://github.com/open-sauced/open-sauced/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 946 | Docs typo fix | 1 | 2022 |
 | [denoland/dotland](https://github.com/denoland/dotland/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 943 | Published Denovel, my Laravel-inspired Deno framework, to `deno.land/x` | 1 | 2020 |
 | [okhosting/awesome-cyber-security](https://github.com/okhosting/awesome-cyber-security/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 822 | Listed Watchtower | 1 | 2026 |
-| [kawalcovid19/wargabantuwarga.com](https://github.com/kawalcovid19/wargabantuwarga.com/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 559 | COVID-19 civic info site: open-map button, province search, kebab-case fix, setup docs | 4 | 2021 |
+| [kawalcovid19/wargabantuwarga.com](https://github.com/kawalcovid19/wargabantuwarga.com/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 560 | COVID-19 civic info site: open-map button, province search, kebab-case fix, setup docs | 4 | 2021 |
 | [reactjs/id.react.dev](https://github.com/reactjs/id.react.dev/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 329 | Indonesian translation fixes for the official React docs | 1 | 2023 |
 
 <sub>Star counts as of December 2026.</sub>
