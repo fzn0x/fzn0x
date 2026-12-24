@@ -10,7 +10,7 @@ All public and open source. Descriptions are straight from each repo.
 | Project | Description | Built with |
 | :--- | :--- | :--- |
 | **[FastEmu](https://github.com/fzn0x/FastEmu)**<br>![stars](https://img.shields.io/badge/stars-6-f5c518?style=flat-square&logo=github)<br>[Website](https://fastemu.functionx.dev) | Modern and faster version of MicroEmu and J2ME Loader with multi instances support to play many games at once (or the same game with different sessions), available in Windows, Linux, MacOS and Android built in Zed GPUI. | `Rust` `Java` `Shell` `PowerShell` `Python` |
-| **[clicky](https://github.com/fzn0x/clicky)**<br>![stars](https://img.shields.io/badge/stars-2-f5c518?style=flat-square&logo=github) | Clicky is auto-clicker desktop app with multi-locations recorder. | `Python` |
+| **[clicky](https://github.com/fzn0x/clicky)**<br>![stars](https://img.shields.io/badge/stars-3-f5c518?style=flat-square&logo=github) | Clicky is auto-clicker desktop app with multi-locations recorder. | `Python` |
 | **[scoop-bucket](https://github.com/fzn0x/scoop-bucket)** | Scoop bucket for fzn0x apps |  |
 | **[worldoptimization](https://github.com/fzn0x/worldoptimization)**<br>![stars](https://img.shields.io/badge/stars-1-f5c518?style=flat-square&logo=github) | Offline backup of worldoptimization Caroline Ellison - Fake Charity Nerd Girl blog. | `HTML` `Python` `JavaScript` |
 | **[homebrew-tap](https://github.com/fzn0x/homebrew-tap)** | For publishing to homebrew cask | `Ruby` |
