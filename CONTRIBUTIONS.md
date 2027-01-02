@@ -79,7 +79,7 @@
 | [web3/web3.js](https://github.com/web3/web3.js/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 19.9k | Synced the web3.php link in the other-languages docs | 1 | 2022 |
 | [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 18.9k | Guide fixes | 1 | 2021 |
 | [npm/cli](https://github.com/npm/cli/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 10.3k | Clearer environment guidance in the bug-report template | 1 | 2022 |
-| [ai/easings.net](https://github.com/ai/easings.net/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 8.7k | Indonesian translation fixes | 1 | 2021 |
+| [ai/easings.net](https://github.com/ai/easings.net/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 8.8k | Indonesian translation fixes | 1 | 2021 |
 | [markdoc/markdoc](https://github.com/markdoc/markdoc/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 8.6k | Link `title` attribute in the parser, better error messages, strict-equality refactor | 3 | 2022 |
 | [crestalnetwork/intentkit](https://github.com/crestalnetwork/intentkit/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 6.5k | README typo and path fixes | 1 | 2025 |
 | [nuxt/awesome](https://github.com/nuxt/awesome/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 5.6k | Listed the `nuxt-web3` community module | 1 | 2021 |
@@ -96,8 +96,8 @@
 | [RioChndr/jaksel-language](https://github.com/RioChndr/jaksel-language/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 958 | New keywords: `worth it` (true) and `seriously` (const) | 2 | 2022 |
 | [matter-labs/zksync-web-era-docs](https://github.com/matter-labs/zksync-web-era-docs/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 956 | Added the missing MetaMask add-network step | 1 | 2023 |
 | [open-sauced/open-sauced](https://github.com/open-sauced/open-sauced/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 946 | Docs typo fix | 1 | 2022 |
-| [denoland/dotland](https://github.com/denoland/dotland/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 942 | Published Denovel, my Laravel-inspired Deno framework, to `deno.land/x` | 1 | 2020 |
-| [okhosting/awesome-cyber-security](https://github.com/okhosting/awesome-cyber-security/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 829 | Listed Watchtower | 1 | 2026 |
+| [denoland/dotland](https://github.com/denoland/dotland/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 941 | Published Denovel, my Laravel-inspired Deno framework, to `deno.land/x` | 1 | 2020 |
+| [okhosting/awesome-cyber-security](https://github.com/okhosting/awesome-cyber-security/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 830 | Listed Watchtower | 1 | 2026 |
 | [kawalcovid19/wargabantuwarga.com](https://github.com/kawalcovid19/wargabantuwarga.com/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 560 | COVID-19 civic info site: open-map button, province search, kebab-case fix, setup docs | 4 | 2021 |
 | [reactjs/id.react.dev](https://github.com/reactjs/id.react.dev/pulls?q=is%3Apr+author%3Afzn0x+is%3Amerged) | 329 | Indonesian translation fixes for the official React docs | 1 | 2023 |
 
